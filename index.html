@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chocolog - Chocolate Cheese Log</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#d4af37',
+                        secondary: '#FFFFFF'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .poster-container {
+            width: 1080px;
+            height: 1920px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, #ffffff 0%, #faf9f6 100%);
+        }
+
+        .logo-text {
+            font-family: 'Pacifico', serif;
+            color: #d4af37;
+            font-size: 4rem;
+            text-shadow: 0 2px 4px rgba(212, 175, 55, 0.2);
+        }
+
+        .main-title {
+            background: linear-gradient(135deg, #d4af37 0%, #f4e4a6 50%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 700;
+            font-size: 3.5rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .decorative-border {
+            background: linear-gradient(90deg, transparent 0%, #d4af37 20%, #d4af37 80%, transparent 100%);
+            height: 2px;
+        }
+
+        .product-shadow {
+            box-shadow: 0 20px 40px rgba(212, 175, 55, 0.15);
+        }
+
+        .contact-item {
+            background: rgba(212, 175, 55, 0.05);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            background: rgba(212, 175, 55, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .ornament {
+            background: radial-gradient(circle, #d4af37 0%, transparent 70%);
+            opacity: 0.1;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+    <div class="poster-container relative overflow-hidden">
+        <div class="ornament absolute top-20 left-20 w-32 h-32 rounded-full"></div>
+        <div class="ornament absolute top-40 right-16 w-24 h-24 rounded-full"></div>
+        <div class="ornament absolute bottom-40 left-16 w-28 h-28 rounded-full"></div>
+
+        <div class="relative z-10 h-full flex flex-col">
+            <div class="flex-1 flex flex-col items-center justify-center px-16 py-20">
+                <div class="text-center mb-16">
+                    <div class="logo-text mb-8">Chocolog</div>
+                    <div class="decorative-border w-32 mx-auto mb-12"></div>
+                    <h1 class="main-title leading-tight mb-8">CHOCOLATE<br>CHEESE LOG</h1>
+                    <div class="decorative-border w-24 mx-auto"></div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-8 mb-16 max-w-4xl">
+                    <div class="product-shadow rounded-2xl overflow-hidden bg-white p-6">
+                        <img src="https://readdy.ai/api/search-image?query=premium%20chocolate%20cheese%20log%20dessert%20with%20golden%20brown%20exterior%20and%20creamy%20white%20cheese%20filling%2C%20elegant%20presentation%20on%20white%20marble%20surface%2C%20soft%20natural%20lighting%2C%20minimalist%20background%2C%20high-end%20bakery%20product%20photography%2C%20rich%20textures%20and%20appetizing%20appearance&width=400&height=300&seq=choco1&orientation=landscape"
+                            alt="Chocolate Cheese Log" class="w-full h-full object-cover object-top rounded-xl">
+                    </div>
+                    <div class="product-shadow rounded-2xl overflow-hidden bg-white p-6">
+                        <img src="https://readdy.ai/api/search-image?query=sliced%20chocolate%20cheese%20log%20showing%20creamy%20cheese%20filling%20inside%20golden%20chocolate%20exterior%2C%20cross-section%20view%2C%20elegant%20plating%20on%20white%20ceramic%20plate%2C%20professional%20food%20photography%2C%20soft%20lighting%2C%20clean%20white%20background&width=400&height=300&seq=choco2&orientation=landscape"
+                            alt="Sliced Chocolate Cheese Log" class="w-full h-full object-cover object-top rounded-xl">
+                    </div>
+                </div>
+
+                <div class="text-center max-w-3xl mb-16">
+                    <p class="text-gray-700 text-xl leading-relaxed mb-6">
+                        Indulge in our signature Chocolate Cheese Log - a perfect harmony of rich, velvety chocolate exterior embracing a smooth, creamy cheese filling. Handcrafted with premium ingredients and artisanal techniques.
+                    </p>
+                    <p class="text-primary font-semibold text-lg">
+                        Experience the ultimate dessert luxury that melts in your mouth
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 gap-6 w-full max-w-2xl">
+                    <div class="contact-item rounded-xl p-6 flex items-center justify-center">
+                        <div class="w-8 h-8 flex items-center justify-center mr-4">
+                            <i class="ri-phone-line text-primary text-2xl"></i>
+                        </div>
+                        <span class="text-gray-800 text-xl font-medium">+1 (555) 123-4567</span>
+                    </div>
+
+                    <div class="contact-item rounded-xl p-6 flex items-center justify-center">
+                        <div class="w-8 h-8 flex items-center justify-center mr-4">
+                            <i class="ri-mail-line text-primary text-2xl"></i>
+                        </div>
+                        <span class="text-gray-800 text-xl font-medium">hello@chocolog.com</span>
+                    </div>
+
+                    <div class="contact-item rounded-xl p-6 flex items-center justify-center">
+                        <div class="w-8 h-8 flex items-center justify-center mr-4">
+                            <i class="ri-global-line text-primary text-2xl"></i>
+                        </div>
+                        <span class="text-gray-800 text-xl font-medium">www.chocolog.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
